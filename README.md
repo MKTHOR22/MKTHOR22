@@ -20,7 +20,7 @@ I am a Junior Research Assistant Fellow at **TiHAN Foundation, IIT Hyderabad** (
 * **Closed Loop Testing and RL:** Tested in **NVIDIA AlpaSim** and reduced drift using RL post training (**GRPO, DAPO**), with lower ADE than the baseline
 * **Vehicle Hardware:** GMSL2 camera integration on **Jetson AGX Orin**, AGX Thor, CAN and RTK GNSS
 
-📂 Full project details: **[Mohan-Krishna-Projects](https://github.com/MKTHOR22/Mohan-Krishna-Projects)**
+ Full project details: **[Mohan-Krishna-Projects](https://github.com/MKTHOR22/Mohan-Krishna-Projects)**
 
 ### Tech Stack
 
@@ -34,9 +34,9 @@ I am a Junior Research Assistant Fellow at **TiHAN Foundation, IIT Hyderabad** (
 
 ### Achievements
 
-* 🏆 **Runner Up**, Smart India Hackathon 2024 (ISRO problem statement)
-* 🚀 **Top 7 All India**, NASA International Space Apps Challenge 2024
-* 🛰️ Participant, Bharatiya Antariksh Hackathon 2024 (ISRO)
+*  **Runner Up**, Smart India Hackathon 2024 (ISRO problem statement)
+*  **Top 7 All India**, NASA International Space Apps Challenge 2024
+*  Participant, Bharatiya Antariksh Hackathon 2024 (ISRO)
 
 ### Education
 
