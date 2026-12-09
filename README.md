@@ -34,6 +34,7 @@ I am a Junior Research Assistant Fellow at **TiHAN Foundation, IIT Hyderabad** (
 
 ### Achievements
 
+*  **Research Contribution Award 2025–26**, TiHAN IIT Hyderabad (Software Defined Vehicle team), presented by the Project Director
 *  **Runner Up**, Smart India Hackathon 2024 (ISRO problem statement)
 *  **Top 7 All India**, NASA International Space Apps Challenge 2024
 *  Participant, Bharatiya Antariksh Hackathon 2024 (ISRO)
